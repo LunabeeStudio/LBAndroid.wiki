@@ -19,7 +19,7 @@ In your Gradle file, add
 ```
 implementation("studio.lunabee.compose:lbctopappbar:_")
 ```
-Replace `_` by the last version if you are not using RefreshVersion plugin.
+Replace `_` by the last version if you are not using [RefreshVersions plugin](https://github.com/jmfayard/refreshVersions).
 
 For a simple `TopAppBar`, with no elevation and no extra padding, just use:
 ```
