@@ -15,7 +15,13 @@ See the JavaDoc for more details.
 
 ### How to use it
 
-For a simple TopAppBar, with no elevation and no extra padding, just use:
+In your Gradle file, add
+```
+implementation("studio.lunabee.compose:lbctopappbar:_")
+```
+Replace `_` by the last version if you are not using RefreshVersion plugin.
+
+For a simple `TopAppBar`, with no elevation and no extra padding, just use:
 ```
 LbcTopAppBar(
    title = "TopAppBar",
@@ -44,7 +50,7 @@ LbcTopAppBar(
 )
 ```
 
-This is a similar approach for a LbcNavigationTopAppBar, with extra parameters
+This is a similar approach for a `LbcNavigationTopAppBar`, with extra parameters
 ```
 LbcNavigationTopAppBar(
     navigationIconRes = R.drawable.ic_back,
@@ -54,7 +60,7 @@ LbcNavigationTopAppBar(
 )
 ```
 
-If you need to display a loader below the TopAppBar, you can use:
+If you need to display a loader below the `TopAppBar`, you can use:
 ```
 LbcLoadingTopAppBar(
     title = "TopAppBar",
