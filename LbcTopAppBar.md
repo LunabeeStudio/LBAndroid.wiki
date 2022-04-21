@@ -1,3 +1,5 @@
+![](https://img.shields.io/maven-central/v/studio.lunabee.compose/lbctopappbar?style=for-the-badge)
+
 ### Introduction
 
 This is the official documentation of `LbcTopAppBar` module. This module provides a set of Compose TopAppBar in order to reduce boilerplate code in yours projects.
