@@ -6,4 +6,5 @@ This is the official documentation of all our Compose libraries. All modules are
 
 | Name | Version |
 |---|---|
-| [LbcTopAppBar](https://github.com/LunabeeStudio/Lunabee_Compose_Android/wiki/LbcTopAppBar) | ![https://search.maven.org/artifact/studio.lunabee.compose/lbctopappbar/0.9.1/aar](https://img.shields.io/maven-central/v/studio.lunabee.compose/lbctopappbar?style=for-the-badge) |
+| [LbcTopAppBar](https://github.com/LunabeeStudio/Lunabee_Compose_Android/wiki/LbcTopAppBar) | ![](https://img.shields.io/maven-central/v/studio.lunabee.compose/lbctopappbar?style=for-the-badge) |
+| [LbcAccessibility](https://github.com/LunabeeStudio/Lunabee_Compose_Android/wiki/LbcAccessibility) | ![](https://img.shields.io/maven-central/v/studio.lunabee.compose/lbcaccessibility?style=for-the-badge) |
