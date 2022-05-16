@@ -22,14 +22,14 @@ implementation("studio.lunabee.compose:lbctopappbar:_")
 Replace `_` by the last version if you are not using [RefreshVersions plugin](https://github.com/jmfayard/refreshVersions).
 
 For a simple `TopAppBar`, with no elevation and no extra padding, just use:
-```
+```kotlin
 LbcTopAppBar(
    title = "TopAppBar",
 )
 ```
 
 You can override extra parameters:
-```
+```kotlin
 LbcTopAppBar(
     title = "TopAppBar",
     applyStatusBarPadding = true, // will add status bar padding, status bar will take the color of the TopAppBar
@@ -38,7 +38,7 @@ LbcTopAppBar(
 ````
 
 You can also override title Composable if you need more than a simple text:
-```
+```kotlin
 LbcTopAppBar(
     elevation = AppBarDefaults.TopAppBarElevation,
     titleComposable = {
@@ -51,7 +51,7 @@ LbcTopAppBar(
 ```
 
 This is a similar approach for a `LbcNavigationTopAppBar`, with extra parameters
-```
+```kotlin
 LbcNavigationTopAppBar(
     navigationIconRes = R.drawable.ic_back,
     onNavigationClicked = { popBack() },
@@ -61,7 +61,7 @@ LbcNavigationTopAppBar(
 ```
 
 If you need to display a loader below the `TopAppBar`, you can use:
-```
+```kotlin
 LbcLoadingTopAppBar(
     title = "TopAppBar",
     isLoading = true,
@@ -71,7 +71,7 @@ LbcLoadingTopAppBar(
 ```
 
 For all type of `TopAppBar`, you can add any menu, already wrapped in a `RowScope`:
-```
+```kotlin
 LbcTopAppBar(
     title = "TopAppBar",
     rowActionsComposable = {
