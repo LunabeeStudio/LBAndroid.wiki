@@ -14,7 +14,7 @@ Replace `_` by the last version if you are not using [RefreshVersions plugin](ht
 ### AccessibilityDescription
 
 We provide an `AccessibilityDescription` class that wrapped some basics parameters for accessibility:
-```
+```kotlin
 data class AccessibilityDescription(
     val text: String? = null,
     val contentDescription: String? = null,
@@ -26,7 +26,7 @@ data class AccessibilityDescription(
 ### StateDescription
 
 `StateDescription` is used to describe an element depending on its state (checked/unchecked, on/off...). You can override default behavior with the following object:
-```
+```kotlin
 data class StateDescription(
     val stateEnabledDescription: String,
     val stateDisabledDescription: String,
@@ -42,7 +42,7 @@ Above objects are used with extension method for `Modifier` (see Javadoc for mor
 - `overrideSemanticsToggleable`
 
 Example of use:
-```
+```kotlin
 Text(
     text = stringResource(id = "My heading text"),
     modifier = Modifier
@@ -62,7 +62,7 @@ https://user-images.githubusercontent.com/72007948/168591369-d603f2da-95fc-48c5-
 
 In this first version, we add a simple Checkbox to make it accessible, `AccessibilityCheckBoxRow` (and its stateless version if you need to handle the state on your side). An example of use can be found in `AccessibilityScreen` in the demo app. 
 
-```
+```kotlin
 AccessibilityCheckBoxRow(
     initialCheckStateValue = false,
     modifier = Modifier
@@ -87,3 +87,18 @@ AccessibilityCheckBoxRow(
 ⚠️ According to Google's documentation, you should display this `Checkbox` only if accessibility is enabled. Otherwise, you can directly used a Checkbox with a onCheckedChange callback.
 
 If you don't want to use this `Checkbox`, or make any other Composable toggleable, you can call directly `addSemanticsToggleable` on your `Modifier`. Be aware that your modifier will be applied after `semantics` and `toggleable` functions.
+
+### AccessibilityState
+You can use `AccessibilityState` to check if talkback is enabled or not:
+```kotlin
+@Composable
+fun MyComposable() {
+	val accessibilityState: AccessibilityState = rememberAccessibilityState()
+
+	if (accessibilityState.isAccessibilityEnabled) {
+		// Display a specific Composable
+	} else {
+		// Normal design.
+	}
+}
+```
